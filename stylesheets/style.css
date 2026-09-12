@@ -1,8 +1,26 @@
+:root {
+  --bg: #fbf8f2;
+  --fg: #2c2926;
+  --link: #3a5f8a;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1a18;
+    --fg: #e4ded4;
+    --link: #8fb4dc;
+  }
+}
+
 html {
   min-height: 100%;
   position: relative;
+  background: var(--bg);
 }
 body {
+  background: var(--bg);
+  color: var(--fg);
   padding-top: 20px;
   padding-left: 175px;
   padding-right: 150px;
@@ -12,7 +30,7 @@ body {
   font-size: 16px;
 }
 a {
-  color: blue;
+  color: var(--link);
   text-decoration: none;
 }
 p {
@@ -36,7 +54,7 @@ div.nav {
   left: 0px;
   right: 0px;
   font-size: small;
-  border-right: 1px solid #000;
+  border-right: 1px solid var(--fg);
   width: 140px;
   text-align: center;
 }
